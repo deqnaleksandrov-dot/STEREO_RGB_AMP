@@ -63,3 +63,7 @@ The full demo starts with the OLED menu, cycles through the six RGB modes at **0
 The enclosure model omits wiring. Use it to understand how the parts fit, then check the [hardware differences](CAD/hardware.md#before-building) against the actual components before ordering or cutting. In particular, the drawing shows 33 pixels per bar and the sketch currently addresses 32.
 
 > **Mains voltage** is present on the power board, including in standby. The files document a prototype. Mains construction and inspection require a qualified person. See the [electrical safety guidance](https://www.hse.gov.uk/electricity/faq.htm).
+
+## License
+
+This project is released under the [MIT License](LICENSE). Third-party libraries and CAD assets retain their original licenses.
